@@ -1,0 +1,24 @@
+-- Onion UIの読み込み（ライブラリURL）
+local Onion = loadstring(game:HttpGet("https://raw.githubusercontent.com/deeeity/Onion/main/source"))()
+
+-- ウィンドウ作成
+local Window = Onion:MakeWindow({
+    Name = "イクイクハブ",
+    SaveConfig = true,
+    ConfigFolder = "MGMN"
+})
+
+-- タブ作成
+local Tab = Window:MakeTab({
+    Name = "Main",
+    Icon = "rbxassetid://4483345998", -- アイコンは適当でOK
+    PremiumOnly = false
+})
+
+-- ボタン作成
+Tab:AddButton({
+    Name = "load",
+    Callback = function()
+        print("load")
+    end    
+})
